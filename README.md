@@ -2,7 +2,7 @@
 
 A Nextflow pipeline for paired-end bulk RNA-seq, from raw FASTQ files to a gene-level counts matrix, followed by differential expression and pathway enrichment analysis in R. The pipeline was applied to six samples (3 control, 3 experimental) and the results were compared with a published study of TYK2 knockout in stem cell-derived pancreatic islets.
 
-Built for BF528 (Applications in Translational Bioinformatics) at Boston University and run on the BU Shared Computing Cluster.
+Built for BF528 (Genetic Analysis) at Boston University and run on the BU Shared Computing Cluster.
 
 ## Pipeline
 
